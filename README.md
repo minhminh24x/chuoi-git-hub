@@ -12,16 +12,16 @@
 
 ---
 
-## 📅 Ngày 336/365 — 02/12/2026
+## 📅 Ngày 337/365 — 03/12/2026
 
 | 🔥 Streak | 💻 Commits | 📈 Progress | 🎯 Target |
 |:---------:|:----------:|:-----------:|:---------:|
-| **336 ngày** | **1194** | **92.0%** | **365** |
+| **337 ngày** | **1195** | **92.3%** | **365** |
 
 ### 🎮 Progress Bar
 
 ```
-▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 92.0% (336/365)
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 92.3% (337/365)
 ```
 
 ---
@@ -30,7 +30,7 @@
 
 <div align="center">
 
-🚀 🌸 🔱 ⚔️ 📚 🌕 💫 💎 🗡️ 🎯 🐉 🦸 🛡️ 📦 🏛️ 🚂 🏆 
+🚀 🌸 🔱 ⚔️ 📚 🌕 💫 💎 🗡️ 🎯 🐉 🦸 🛡️ 🦉 📦 🏛️ 🚂 🏆 
 
 </div>
 
@@ -60,7 +60,7 @@
 
 ## 💬 Quote Hôm Nay
 
-> *"Success is the sum of small efforts repeated day in and day out."*
+> *"Programs must be written for people to read. - Harold Abelson"*
 
 ---
 
