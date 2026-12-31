@@ -12,16 +12,16 @@
 
 ---
 
-## 📅 Ngày 365/365 — 31/12/2026
+## 📅 Ngày 1/365 — 01/01/2027
 
 | 🔥 Streak | 💻 Commits | 📈 Progress | 🎯 Target |
 |:---------:|:----------:|:-----------:|:---------:|
-| **365 ngày** | **1222** | **100.0%** | **365** |
+| **1 ngày** | **1223** | **.2%** | **365** |
 
 ### 🎮 Progress Bar
 
 ```
-▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 100.0% (365/365)
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ .2% (1/365)
 ```
 
 ---
@@ -30,7 +30,7 @@
 
 <div align="center">
 
-🚀 🌸 🔱 ⚔️ 📚 🌕 💫 💎 🗡️ 🎯 🐉 🦸 🛡️ 👑 📦 🏛️ 🚂 🏆 
+🚀 🌅 📦 🏛️ 🚂 🏆 
 
 </div>
 
@@ -40,19 +40,19 @@
 | Icon | Thành Tựu | Điều Kiện | Status |
 |:----:|-----------|:---------:|:------:|
 | 🚀 | Bước Đầu Tiên | 1 ngày | ✅ |
-| 🌸 | Hattsune | 3 ngày | ✅ |
-| 🔱 | Tuần Lễ Đầu | 7 ngày | ✅ |
-| ⚔️ | Chiến Binh | 14 ngày | ✅ |
-| 📚 | Học Viên | 21 ngày | ✅ |
-| 🌕 | Tháng Đầu | 30 ngày | ✅ |
-| 💫 | Half Century | 50 ngày | ✅ |
-| 💎 | CENTURY | 100 ngày | ✅ |
-| 🗡️ | Samurai | 150 ngày | ✅ |
-| 🎯 | Nửa Chặng Đường | 182 ngày | ✅ |
-| 🐉 | Huyền Thoại | 200 ngày | ✅ |
-| 🦸 | Siêu Nhân | 250 ngày | ✅ |
-| 🛡️ | SPARTAN | 300 ngày | ✅ |
-| 👑 | VƯƠNG GIẢ 365 | 365 ngày | ✅ |
+| 🌸 | Hattsune | 3 ngày | ⏳ |
+| 🔱 | Tuần Lễ Đầu | 7 ngày | ⏳ |
+| ⚔️ | Chiến Binh | 14 ngày | ⏳ |
+| 📚 | Học Viên | 21 ngày | ⏳ |
+| 🌕 | Tháng Đầu | 30 ngày | ⏳ |
+| 💫 | Half Century | 50 ngày | ⏳ |
+| 💎 | CENTURY | 100 ngày | ⏳ |
+| 🗡️ | Samurai | 150 ngày | ⏳ |
+| 🎯 | Nửa Chặng Đường | 182 ngày | ⏳ |
+| 🐉 | Huyền Thoại | 200 ngày | ⏳ |
+| 🦸 | Siêu Nhân | 250 ngày | ⏳ |
+| 🛡️ | SPARTAN | 300 ngày | ⏳ |
+| 👑 | VƯƠNG GIẢ 365 | 365 ngày | ⏳ |
 
 </details>
 
@@ -60,7 +60,7 @@
 
 ## 💬 Quote Hôm Nay
 
-> *"👑 VƯƠNG GIẢ! 365 NGÀY - BẠN ĐÃ CHINH PHỤC!"*
+> *"Consistency beats talent when talent doesn't work hard."*
 
 ---
 
